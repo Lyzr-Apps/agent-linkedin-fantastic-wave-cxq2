@@ -1,0 +1,36 @@
+{
+  "agent_name": "LinkedIn Automation Agent",
+  "agent_id": "699ecb320c8cf263f9585e62",
+  "description": "AI-powered LinkedIn automation agent that creates professional posts, analyzes engagement strategies, and generates personalized connection outreach messages.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "task_type": "string",
+    "post_content": "string",
+    "hashtags": "string",
+    "hook_line": "string",
+    "call_to_action": "string",
+    "tone": "string",
+    "engagement_tips": "string",
+    "best_practices": "string",
+    "connection_message": "string",
+    "message_context": "string",
+    "additional_suggestions": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "task_type": "The type of task: post_creation, engagement_analysis, or connection_outreach",
+    "post_content": "The drafted LinkedIn post content",
+    "hashtags": "Comma-separated recommended hashtags",
+    "hook_line": "Attention-grabbing opening line for the post",
+    "call_to_action": "Suggested call to action for the post",
+    "tone": "The tone of the content: professional, casual, thought-leadership, or storytelling",
+    "engagement_tips": "Tips and strategies for improving LinkedIn engagement",
+    "best_practices": "Best practices and recommendations",
+    "connection_message": "The personalized connection request or outreach message",
+    "message_context": "Context about why this message approach was chosen",
+    "additional_suggestions": "Any additional suggestions or alternative approaches",
+    "summary": "A brief summary of what was generated"
+  }
+}

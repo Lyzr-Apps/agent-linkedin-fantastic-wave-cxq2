@@ -1,0 +1,21 @@
+{
+  "agent_name": "LinkedIn Automation Agent",
+  "agent_id": "699ecb320c8cf263f9585e62",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "task_type": "string",
+    "post_content": "string",
+    "hashtags": "string",
+    "hook_line": "string",
+    "call_to_action": "string",
+    "tone": "string",
+    "engagement_tips": "string",
+    "best_practices": "string",
+    "connection_message": "string",
+    "message_context": "string",
+    "additional_suggestions": "string",
+    "summary": "string"
+  }
+}
